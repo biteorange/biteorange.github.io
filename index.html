@@ -1,23 +1,441 @@
----
-layout: default
----
-
-<div class="home">
-
-  <h1 class="page-heading">Posts</h1>
-
-  <ul class="post-list">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
-      </li>
-    {% endfor %}
-  </ul>
-
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
-</div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiansheng Yao | Research Scientist and Manager at Google DeepMind</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="author" content="Tiansheng Yao">
+  <meta name="description" content="Tiansheng Yao, Research Scientist and Manager at Google DeepMind, works on Recursive Self-Improvement (RSI) and Agentic Post-Training as a core contributor to Gemini.">
+  <link rel="canonical" href="https://biteorange.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="profile:first_name" content="Tiansheng">
+  <meta property="profile:last_name" content="Yao">
+  <meta property="og:title" content="Tiansheng Yao | Research Scientist and Manager at Google DeepMind">
+  <meta property="og:description" content="Tiansheng Yao, Research Scientist and Manager at Google DeepMind, works on Recursive Self-Improvement (RSI) and Agentic Post-Training as a core contributor to Gemini.">
+  <meta property="og:url" content="https://biteorange.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "https://biteorange.github.io/#profile",
+    "url": "https://biteorange.github.io/",
+    "name": "Tiansheng Yao | Research Scientist and Manager at Google DeepMind",
+    "inLanguage": "en",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://biteorange.github.io/#person",
+      "name": "Tiansheng Yao",
+      "url": "https://biteorange.github.io/",
+      "sameAs": [
+        "https://www.linkedin.com/in/tianshengyao",
+        "https://scholar.google.com/citations?user=qrAQtIoAAAAJ&hl=en"
+      ],
+      "jobTitle": [
+        "Research Scientist",
+        "Manager"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/"
+      },
+      "description": "Tiansheng Yao is a Research Scientist and Manager at Google DeepMind. Yao is a core contributor to Gemini Helium, Gemini Carbon, Gemini Argon, Gemini Decision Model 1, and Gemini Live 3.8 Thinking & Extended Thinking. Yao’s work focuses on model hill climbing through Recursive Self-Improvement (RSI) and on Agentic Post-Training. Yao’s earlier research focused on recommender systems deployed across Google Ads, YouTube, and Google Search. Yao also contributed to TensorFlow Recommenders.",
+      "knowsAbout": [
+        "Large language models (LLMs)",
+        "Recursive Self-Improvement (RSI)",
+        "Agentic Post-Training",
+        "Model hill climbing",
+        "Gemini frontier models",
+        "Recommender systems",
+        "Statistical machine learning",
+        "Graphical models"
+      ],
+      "givenName": "Tiansheng",
+      "familyName": "Yao"
+    },
+    "mentions": [
+      {
+        "@type": "CreativeWork",
+        "@id": "https://biteorange.github.io/#gemini-helium",
+        "name": "Gemini Helium",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://biteorange.github.io/#gemini-carbon",
+        "name": "Gemini Carbon",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+        }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://biteorange.github.io/#gemini-argon",
+        "name": "Gemini Argon",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+        }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://biteorange.github.io/#gemini-decision-model-1",
+        "name": "Gemini Decision Model 1",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+        }
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://biteorange.github.io/#gemini-live-3-8",
+        "name": "Gemini Live 3.8 Thinking & Extended Thinking",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://biteorange.github.io/#tensorflow-recommenders",
+        "name": "TensorFlow Recommenders",
+        "codeRepository": "https://github.com/tensorflow/recommenders",
+        "contributor": {
+          "@type": "Role",
+          "roleName": "Core contributor",
+          "contributor": {
+            "@id": "https://biteorange.github.io/#person"
+          }
+        },
+        "subjectOf": {
+          "@type": "BlogPosting",
+          "url": "https://blog.tensorflow.org/2020/09/introducing-tensorflow-recommenders.html"
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://biteorange.github.io/#self-supervised-recommendations",
+        "name": "Self-supervised Learning for Large-scale Item Recommendations",
+        "url": "https://arxiv.org/abs/2007.12865",
+        "sameAs": "https://doi.org/10.48550/arXiv.2007.12865",
+        "author": [
+          {
+            "@id": "https://biteorange.github.io/#person"
+          },
+          {
+            "@type": "Person",
+            "name": "Xinyang Yi"
+          },
+          {
+            "@type": "Person",
+            "name": "Derek Zhiyuan Cheng"
+          },
+          {
+            "@type": "Person",
+            "name": "Felix Yu"
+          },
+          {
+            "@type": "Person",
+            "name": "Ting Chen"
+          },
+          {
+            "@type": "Person",
+            "name": "Aditya Menon"
+          },
+          {
+            "@type": "Person",
+            "name": "Lichan Hong"
+          },
+          {
+            "@type": "Person",
+            "name": "Ed H. Chi"
+          },
+          {
+            "@type": "Person",
+            "name": "Steve Tjoa"
+          },
+          {
+            "@type": "Person",
+            "name": "Jieqi Kang"
+          },
+          {
+            "@type": "Person",
+            "name": "Evan Ettinger"
+          }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://biteorange.github.io/#deep-hash-embedding",
+        "name": "Learning to Embed Categorical Features without Embedding Tables for Recommendation",
+        "alternateName": "Deep Hash Embedding for Recommendation",
+        "url": "https://arxiv.org/abs/2010.10784",
+        "sameAs": "https://doi.org/10.48550/arXiv.2010.10784",
+        "author": [
+          {
+            "@type": "Person",
+            "name": "Wang-Cheng Kang"
+          },
+          {
+            "@type": "Person",
+            "name": "Derek Zhiyuan Cheng"
+          },
+          {
+            "@id": "https://biteorange.github.io/#person"
+          },
+          {
+            "@type": "Person",
+            "name": "Xinyang Yi"
+          },
+          {
+            "@type": "Person",
+            "name": "Ting Chen"
+          },
+          {
+            "@type": "Person",
+            "name": "Lichan Hong"
+          },
+          {
+            "@type": "Person",
+            "name": "Ed H. Chi"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preload" href="newsreader-text.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face {
+      font-family: Newsreader;
+      src: url("newsreader-text.ttf") format("truetype");
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Source Sans 3";
+      src: url("source-sans-3-latin.woff2") format("woff2");
+      font-weight: 200 900;
+      font-display: swap;
+    }
+    :root {
+      --ink: #1e2429;
+      --muted: #606a72;
+      --link: #325f82;
+      --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 1.125rem/1.55 Newsreader, Georgia, serif;
+    }
+    main {
+      max-width: 42.5rem;
+      margin: clamp(2.5rem, 7vh, 5rem) auto 3rem;
+      padding-inline: clamp(1.375rem, 6vw, 2.5rem);
+    }
+    header { margin-bottom: 2rem; }
+    h1, h2, h3, p, ul { margin: 0; }
+    h1, h2 { font-weight: 400; }
+    h1 {
+      font-size: clamp(2.375rem, 6vw, 2.875rem);
+      letter-spacing: -.028em;
+      word-spacing: .045em;
+      line-height: 1.1;
+    }
+    address, .note, footer, li a {
+      font: 380 .9375rem/1.4 var(--sans);
+      letter-spacing: .01em;
+      color: var(--muted);
+    }
+    address { margin-top: .375rem; overflow-wrap: anywhere; }
+    p { text-wrap: pretty; }
+    main > p a { white-space: nowrap; }
+    main > p + p { margin-top: .875rem; text-wrap: balance; }
+    a { color: var(--link); text-decoration: none; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+    .contributions-heading {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .125rem 1rem;
+      margin-top: 2.5rem;
+    }
+    h2 { font-size: 1.6875rem; letter-spacing: -.025em; line-height: 1.2; }
+    .note, footer { font-size: .875rem; }
+    h3 {
+      margin: 1.625rem 0 .75rem;
+      font: 560 .84375rem/1.6 var(--sans);
+      text-transform: uppercase;
+      letter-spacing: .105em;
+      word-spacing: .04em;
+      color: #435563;
+    }
+    .contributions-heading + section h3 { margin-top: 1.25rem; }
+    ul { list-style: none; padding: 0; }
+    li {
+      display: grid;
+      grid-template-columns: 1.5rem minmax(0, 1fr);
+      gap: .875rem;
+      align-items: start;
+      font-size: 1.0625rem;
+      line-height: 1.5rem;
+    }
+    li + li { margin-top: .8125rem; }
+    .element, li svg {
+      box-sizing: border-box;
+      width: 1.5rem;
+      height: 1.5rem;
+      color: #475663;
+      margin-top: -.0625rem;
+    }
+    .element {
+      display: grid;
+      place-items: center;
+      border: 1px solid #909ba3;
+      border-radius: 3px;
+      font: 500 .875rem/1 var(--sans);
+      letter-spacing: -.02em;
+    }
+    .tf { font-size: .8125rem; }
+    li svg {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    li > span { text-wrap: pretty; }
+    li a { color: var(--link); font-size: .875rem; font-weight: 400; }
+    li > span > a, .resources { margin-left: .35rem; white-space: nowrap; }
+    .resources { display: inline-flex; align-items: baseline; gap: .625rem; }
+    footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 2.5rem; }
+    footer a { color: inherit; padding-block: .375rem; }
+    @media (pointer: coarse) {
+      li a { position: relative; }
+      li a::after { content: ""; position: absolute; inset: -.35rem -.2rem; }
+    }
+    @media print {
+      main { margin: 0 auto; padding: 0; }
+      body { font-size: 11pt; }
+      header, .contributions-heading, li { break-inside: avoid; }
+      h2, h3 { break-after: avoid; }
+      a { color: inherit; }
+    }
+    @media (max-width: 38rem) {
+      body { font-size: 1.0625rem; }
+      main { margin-top: 2.25rem; }
+      header { margin-bottom: 1.625rem; }
+      .contributions-heading { margin-top: 2rem; }
+      .resources { display: flex; margin: .125rem 0 0; }
+      li { gap: .75rem; }
+    }
+  </style>
+</head>
+<body>
+  <main id="profile">
+    <header id="person">
+      <h1>Tiansheng Yao</h1>
+      <address aria-label="Contact">
+        <span data-nosnippet translate="no">&#116;&#105;&#97;&#110;&#115;&#104;&#101;&#110;&#103;&#46;&#121;&#97;&#111; [at] &#103;&#109;&#97;&#105;&#108; [dot] &#99;&#111;&#109;</span>
+      </address>
+    </header>
+    <p>I’m a Research Scientist and Manager at <a href="https://deepmind.google/">Google DeepMind</a>. I work on Recursive Self-Improvement&nbsp;(RSI) and Agentic Post-Training for Gemini, Google’s family of frontier models.</p>
+    <p>My earlier research focused on recommender systems deployed across Google&nbsp;Ads, YouTube, and Google&nbsp;Search.</p>
+    <section aria-labelledby="contributions">
+      <div class="contributions-heading">
+        <h2 id="contributions">Selected Contributions</h2>
+        <p class="note">Projects and papers I can share publicly.</p>
+      </div>
+      <section aria-labelledby="gemini-models">
+        <h3 id="gemini-models">Gemini Models</h3>
+        <ul role="list">
+          <li id="gemini-helium">
+            <span class="element" aria-hidden="true">He</span>
+            <span>Gemini Helium <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" aria-label="Gemini Helium blog post">[blog]</a></span>
+          </li>
+          <li id="gemini-carbon">
+            <span class="element" aria-hidden="true">C</span>
+            <span>Gemini Carbon <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/" aria-label="Gemini Carbon blog post">[blog]</a></span>
+          </li>
+          <li id="gemini-argon">
+            <span class="element" aria-hidden="true">Ar</span>
+            <span>Gemini Argon <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/" aria-label="Gemini Argon blog post">[blog]</a></span>
+          </li>
+          <li id="gemini-decision-model-1">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12C13 12 11 5 16.5 5M7.5 12C13 12 11 19 16.5 19"/></svg>
+            <span>Gemini Decision Model 1 <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" aria-label="Gemini Decision Model 1 blog post">[blog]</a></span>
+          </li>
+          <li id="gemini-live-3-8">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10M21 10v4"/></svg>
+            <span>Gemini Live 3.8 Thinking &amp; Extended&nbsp;Thinking <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/" aria-label="Gemini Live 3.8 Thinking &amp; Extended Thinking blog post">[blog]</a></span>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="recommender-systems">
+        <h3 id="recommender-systems">Recommender Systems</h3>
+        <ul role="list">
+          <li id="tensorflow-recommenders">
+            <span class="element tf" aria-hidden="true">TF</span>
+            <span>TensorFlow Recommenders <span class="resources"><a href="https://github.com/tensorflow/recommenders" aria-label="TensorFlow Recommenders on GitHub">[GitHub]</a> <a href="https://blog.tensorflow.org/2020/09/introducing-tensorflow-recommenders.html" aria-label="Introducing TensorFlow Recommenders blog post">[blog]</a></span></span>
+          </li>
+          <li id="self-supervised-recommendations">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path id="paper" d="M13.5 2.5H6A1.5 1.5 0 0 0 4.5 4v16A1.5 1.5 0 0 0 6 21.5h12a1.5 1.5 0 0 0 1.5-1.5V8.5z M13.5 2.5v6h6 M8 12.5h8 M8 16.5h5"/></svg>
+            <span>Self-Supervised Learning for Large-Scale Item Recommendations <a href="https://arxiv.org/abs/2007.12865" aria-label="Self-Supervised Learning for Large-Scale Item Recommendations paper">[paper]</a></span>
+          </li>
+          <li id="deep-hash-embedding">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#paper"/></svg>
+            <span>Deep Hash Embedding for Recommendation <a href="https://arxiv.org/abs/2010.10784" aria-label="Learning to Embed Categorical Features without Embedding Tables for Recommendation paper">[paper]</a></span>
+          </li>
+        </ul>
+      </section>
+    </section>
+    <footer>
+      <a rel="me" href="https://www.linkedin.com/in/tianshengyao">LinkedIn</a>
+      <a rel="me" href="https://scholar.google.com/citations?user=qrAQtIoAAAAJ&amp;hl=en">Google Scholar</a>
+    </footer>
+  </main>
+</body>
+</html>
