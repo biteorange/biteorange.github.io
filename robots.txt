@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://biteorange.github.io/sitemap.xml
+Sitemap: https://tyao.me/sitemap.xml
